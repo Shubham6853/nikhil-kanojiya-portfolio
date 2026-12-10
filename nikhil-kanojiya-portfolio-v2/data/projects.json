@@ -1,0 +1,144 @@
+[
+  {
+    "id": "proj-1",
+    "title": "Terra & Pine — Brand Identity System",
+    "category": "Brand Identity",
+    "tools": [
+      "Illustrator",
+      "Photoshop"
+    ],
+    "year": "2026",
+    "featured": true,
+    "likes": 18,
+    "image": "/images/opt_brand_stationery.jpg",
+    "gallery": [
+      "/images/opt_brand_stationery.jpg",
+      "/images/opt_coffee_packaging.jpg"
+    ],
+    "brief": "Create a calm, tactile stationery and visual identity system for an architectural studio seeking an understated luxury presence.",
+    "approach": "Built geometric monogram emblems in Adobe Illustrator paired with terracotta, forest green, and blind-embossed print mockups in Photoshop.",
+    "deliverables": [
+      "Primary Logo & Monogram",
+      "Business Cards",
+      "Envelopes & Letterhead",
+      "Brand Color Palette"
+    ]
+  },
+  {
+    "id": "proj-2",
+    "title": "Roast Geometry — Specialty Coffee Packaging",
+    "category": "Packaging",
+    "tools": [
+      "Illustrator",
+      "Photoshop"
+    ],
+    "year": "2026",
+    "featured": true,
+    "likes": 24,
+    "image": "/images/opt_coffee_packaging.jpg",
+    "gallery": [
+      "/images/opt_coffee_packaging.jpg",
+      "/images/opt_brand_stationery.jpg"
+    ],
+    "brief": "Design shelf-ready kraft pouch and retail box packaging that stands out in modern specialty coffee shops.",
+    "approach": "Developed a modular Bauhaus geometric pattern in Illustrator using burnt orange and cobalt blue, then rendered print-ready 3D mockups in Photoshop.",
+    "deliverables": [
+      "Kraft Pouch Dieline",
+      "Retail Box Design",
+      "Pattern System",
+      "Print-Ready CMYK Files"
+    ]
+  },
+  {
+    "id": "proj-3",
+    "title": "Neon Bloom — Digital Photo Manipulation",
+    "category": "Photo Manipulation",
+    "tools": [
+      "Photoshop"
+    ],
+    "year": "2026",
+    "featured": true,
+    "likes": 31,
+    "image": "/images/opt_photo_manipulation.jpg",
+    "gallery": [
+      "/images/opt_photo_manipulation.jpg",
+      "/images/opt_before_ocean.jpg"
+    ],
+    "brief": "Craft a surreal hero key visual blending organic botanicals with futuristic chrome geometry for a music festival campaign.",
+    "approach": "Composited multiple lighting passes, reflections, atmospheric mist, and color-graded glow layers non-destructively in Adobe Photoshop.",
+    "deliverables": [
+      "High-Res Key Visual",
+      "Social Teaser Crops",
+      "Color-Graded PSD"
+    ]
+  },
+  {
+    "id": "proj-4",
+    "title": "Creative Desk — Isometric Vector Illustration",
+    "category": "Vector Art",
+    "tools": [
+      "Illustrator"
+    ],
+    "year": "2025",
+    "featured": false,
+    "likes": 15,
+    "image": "/images/opt_vector_studio.jpg",
+    "gallery": [
+      "/images/opt_vector_studio.jpg"
+    ],
+    "brief": "Illustrate a vibrant isometric studio workspace for a digital creator landing page and editorial header.",
+    "approach": "Constructed on a strict 30-degree isometric grid in Adobe Illustrator using custom mesh gradients in coral, indigo, and warm gold.",
+    "deliverables": [
+      "Scalable SVG & AI Vector",
+      "Hero Banner Exports",
+      "Icon Spot Elements"
+    ]
+  },
+  {
+    "id": "proj-5",
+    "title": "Solis Botanicals — Social Media Campaign",
+    "category": "Social Media",
+    "tools": [
+      "Photoshop",
+      "Canva"
+    ],
+    "year": "2026",
+    "featured": false,
+    "likes": 22,
+    "image": "/images/opt_skincare_social.jpg",
+    "gallery": [
+      "/images/opt_skincare_social.jpg"
+    ],
+    "brief": "Launch a cohesive skincare product visual kit with reusable templates for Instagram feeds, stories, and paid ads.",
+    "approach": "Retouched studio product visuals in Photoshop for warm natural shadows, then built a client-editable 12-template Canva brand kit.",
+    "deliverables": [
+      "Product Retouching",
+      "Instagram Carousel Kit",
+      "Canva Brand Templates",
+      "Story Ad Variations"
+    ]
+  },
+  {
+    "id": "proj-6",
+    "title": "Chromatic Form — Swiss Gallery Poster",
+    "category": "Print & Posters",
+    "tools": [
+      "Illustrator",
+      "Photoshop"
+    ],
+    "year": "2025",
+    "featured": false,
+    "likes": 20,
+    "image": "/images/opt_swiss_poster.jpg",
+    "gallery": [
+      "/images/opt_swiss_poster.jpg"
+    ],
+    "brief": "Design a bold exhibition poster celebrating overprint color theory and international typographic grids.",
+    "approach": "Layered translucent CMY geometric arcs with halftone print textures in Illustrator and Photoshop for crisp A2 gallery reproduction.",
+    "deliverables": [
+      "A2 Print-Ready Poster",
+      "Halftone Color Layers",
+      "Gallery Mockup"
+    ]
+  }
+]

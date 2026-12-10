@@ -1,0 +1,14 @@
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #09090C;
+  background-image:
+    radial-gradient(at 15% 10%, rgba(255, 77, 42, 0.14) 0px, transparent 45%),
+    radial-gradient(at 85% 15%, rgba(49, 168, 255, 0.12) 0px, transparent 45%);
+  color: #F5F5F5;
+}
+.glass-admin {
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  background: rgba(22, 22, 29, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}

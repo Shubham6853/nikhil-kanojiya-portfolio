@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nikhil Kanojiya — Graphic Designer Portfolio</title>
+  <meta name="description" content="Portfolio of Nikhil Kanojiya, Graphic Designer with 1 year of experience in Adobe Photoshop, Adobe Illustrator, and Canva." />
+  <meta property="og:title" content="Nikhil Kanojiya — Graphic Designer Portfolio" />
+  <meta property="og:description" content="Brand identity, packaging, social media creatives, and Adobe Photoshop/Illustrator/Canva visual design." />
+  <meta property="og:type" content="website" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="/js/tailwind-config.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body class="text-neutral-900 dark:text-neutral-100 antialiased transition-colors duration-300">
+
+  <div id="toast-container" class="fixed bottom-5 right-5 z-[100] flex flex-col gap-2 max-w-sm pointer-events-none"></div>
+
+  <!-- Glassmorphic Navbar -->
+  <header class="sticky top-0 z-40 glass-nav border-b border-white/40 dark:border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-2.5 shrink-0">
+        <span class="w-9 h-9 rounded-xl bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 font-black text-sm flex items-center justify-center">NK.</span>
+        <div class="hidden sm:block leading-tight">
+          <div class="font-bold text-sm">Nikhil Kanojiya</div>
+          <div class="text-[11px] text-neutral-500 dark:text-neutral-400">Graphic Designer</div>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-neutral-700 dark:text-neutral-300">
+        <a href="#work" class="hover:text-[#FF4D2A] transition-colors">Work</a>
+        <a href="#before-after" class="hover:text-[#FF4D2A] transition-colors">Retouching</a>
+        <a href="#tools" class="hover:text-[#FF4D2A] transition-colors">Tools</a>
+        <a href="#services" class="hover:text-[#FF4D2A] transition-colors">Services</a>
+        <a href="#about" class="hover:text-[#FF4D2A] transition-colors">About &amp; CV</a>
+        <a href="#faq" class="hover:text-[#FF4D2A] transition-colors">FAQ</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <button id="theme-toggle-btn" type="button" aria-label="Toggle dark mode" class="p-2 rounded-xl glass-card hover:border-[#FF4D2A] transition-colors">
+          <i data-lucide="moon" class="w-4 h-4 dark:hidden"></i>
+          <i data-lucide="sun" class="w-4 h-4 hidden dark:block text-amber-400"></i>
+        </button>
+        <a href="#contact" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 hover:bg-[#FF4D2A] dark:hover:bg-[#FF4D2A] dark:hover:text-white transition-colors">Hire Me <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i></a>
+        <button id="mobile-menu-btn" type="button" aria-label="Open menu" class="md:hidden p-2 rounded-xl glass-card"><i data-lucide="menu" class="w-4 h-4"></i></button>
+      </div>
+    </div>
+    <div id="mobile-nav" class="hidden md:hidden border-t border-white/30 dark:border-white/10 px-4 py-3 space-y-1 glass-nav">
+      <a href="#work" class="mobile-nav-link block px-3 py-2 text-sm font-medium rounded-lg">Selected Work</a>
+      <a href="#before-after" class="mobile-nav-link block px-3 py-2 text-sm font-medium rounded-lg">Retouching</a>
+      <a href="#tools" class="mobile-nav-link block px-3 py-2 text-sm font-medium rounded-lg">Tools</a>
+      <a href="#services" class="mobile-nav-link block px-3 py-2 text-sm font-medium rounded-lg">Services</a>
+      <a href="#about" class="mobile-nav-link block px-3 py-2 text-sm font-medium rounded-lg">About &amp; CV</a>
+      <a href="#faq" class="mobile-nav-link block px-3 py-2 text-sm font-medium rounded-lg">FAQ</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2 text-sm font-medium rounded-lg">Contact</a>
+    </div>
+  </header>
+
+  <main id="top" class="space-y-4">
+    <!-- Hero -->
+    <section class="pt-8 pb-10 sm:pt-12 sm:pb-14">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-6 space-y-5">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass-card">
+              <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+              <span id="hero-availability" class="text-xs font-semibold">Available for Freelance &amp; Junior Graphic Design Roles</span>
+            </div>
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.06]">Visual design that makes brands <span class="text-[#FF4D2A]">impossible to ignore.</span></h1>
+            <p class="text-sm sm:text-base text-neutral-600 dark:text-neutral-300 leading-relaxed max-w-xl">Hi, I'm <strong class="text-neutral-900 dark:text-white">Nikhil Kanojiya</strong> — a Graphic Designer with 1 year of hands-on experience crafting brand identities, social media campaigns, packaging, and digital art using Photoshop, Illustrator, and Canva.</p>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-xl bg-[#001E36] text-[#31A8FF] text-xs font-bold">Ps · Adobe Photoshop</span>
+              <span class="px-3 py-1.5 rounded-xl bg-[#330000] text-[#FF9A00] text-xs font-bold">Ai · Adobe Illustrator</span>
+              <span class="px-3 py-1.5 rounded-xl bg-[#002B36] text-[#00C4CC] text-xs font-bold">C · Canva</span>
+            </div>
+            <div class="flex flex-wrap gap-3 pt-1">
+              <a href="#work" class="px-6 py-3 rounded-2xl text-sm font-bold bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 hover:bg-[#FF4D2A] dark:hover:bg-[#FF4D2A] dark:hover:text-white transition-colors">Explore Selected Works</a>
+              <a href="#contact" class="px-5 py-3 rounded-2xl text-sm font-semibold glass-card hover:border-[#FF4D2A] transition-colors">Start a Project</a>
+            </div>
+          </div>
+          <div class="lg:col-span-6"><div id="hero-bento" class="grid grid-cols-12 gap-3"></div></div>
+        </div>
+
+        <div class="mt-10 p-5 sm:p-6 rounded-3xl glass-card grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
+          <div><div class="text-xl sm:text-2xl font-black">1 Year</div><div class="text-xs text-neutral-500 dark:text-neutral-400">Hands-on Experience</div></div>
+          <div><div class="text-xl sm:text-2xl font-black">Certified</div><div class="text-xs text-neutral-500 dark:text-neutral-400">Graphic Design Course</div></div>
+          <div><div class="text-xl sm:text-2xl font-black">3 Core Tools</div><div class="text-xs text-neutral-500 dark:text-neutral-400">Photoshop, Illustrator &amp; Canva</div></div>
+          <div><div class="text-xl sm:text-2xl font-black" id="stat-project-count">6+ Works</div><div class="text-xs text-neutral-500 dark:text-neutral-400">Paginated Catalog</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 200+ Works Ready Portfolio Gallery -->
+    <section id="work" class="py-10 sm:py-14">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="space-y-1">
+            <span class="text-xs font-bold uppercase tracking-widest text-[#FF4D2A]">Selected Portfolio</span>
+            <h2 class="text-2xl sm:text-4xl font-black tracking-tight">Featured Graphic Design Works</h2>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="featured-only-btn" type="button" class="px-3 py-1.5 rounded-xl text-xs font-bold glass-card hover:border-[#FF4D2A]">★ Featured Only</button>
+            <div class="inline-flex rounded-xl p-1 glass-card gap-1">
+              <button id="view-detailed-btn" type="button" class="px-2.5 py-1 rounded-lg text-xs font-bold bg-neutral-900 text-white dark:bg-white dark:text-neutral-900">Cards</button>
+              <button id="view-compact-btn" type="button" class="px-2.5 py-1 rounded-lg text-xs font-bold">Wall Grid</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Filters -->
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+          <div id="category-filters" class="flex flex-wrap gap-2"></div>
+          <div class="flex flex-wrap sm:flex-nowrap items-center gap-2">
+            <select id="tool-filter" class="px-3 py-2 rounded-xl text-xs font-semibold glass-card focus:outline-none">
+              <option value="All">All Tools</option><option value="Photoshop">Adobe Photoshop</option><option value="Illustrator">Adobe Illustrator</option><option value="Canva">Canva</option>
+            </select>
+            <input id="project-search" type="text" placeholder="Search 200+ works..." class="flex-1 sm:w-52 px-3.5 py-2 rounded-xl text-xs glass-card focus:outline-none" />
+          </div>
+        </div>
+
+        <div class="text-xs font-semibold text-neutral-500 dark:text-neutral-400" id="gallery-showing-label">Loading works...</div>
+        <div id="projects-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+
+        <div id="load-more-wrap" class="hidden text-center pt-4">
+          <button id="load-more-btn" type="button" class="px-6 py-3 rounded-2xl text-xs font-bold glass-card hover:border-[#FF4D2A] hover:text-[#FF4D2A] transition-colors">Load More Works</button>
+        </div>
+
+        <div id="projects-empty" class="hidden text-center py-12 rounded-3xl glass-card">
+          <p class="text-sm text-neutral-500">No matching works found.</p>
+          <button id="clear-filters-btn" type="button" class="mt-3 px-4 py-2 rounded-xl text-xs font-bold bg-neutral-900 dark:bg-white text-white dark:text-neutral-900">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compact Before / After + Tools Combined Rhythm -->
+    <section id="before-after" class="py-10 sm:py-14">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="p-6 sm:p-8 rounded-3xl glass-card grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-5 space-y-4">
+            <span class="text-xs font-bold uppercase tracking-widest text-[#FF4D2A]">Adobe Photoshop Breakdown</span>
+            <h2 class="text-2xl sm:text-3xl font-black tracking-tight">Drag to see the transformation.</h2>
+            <p class="text-sm text-neutral-600 dark:text-neutral-300 leading-relaxed">Slide across to compare the raw unedited dusk plate against the finished multi-layered Photoshop composite with lighting, reflections, and color grading.</p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <button type="button" data-ba-preset="100" class="ba-preset-btn px-3 py-1.5 rounded-xl text-xs font-bold glass-card hover:border-[#FF4D2A]">Raw Plate</button>
+              <button type="button" data-ba-preset="50" class="ba-preset-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-neutral-900 dark:bg-white text-white dark:text-neutral-900">50 / 50 Split</button>
+              <button type="button" data-ba-preset="0" class="ba-preset-btn px-3 py-1.5 rounded-xl text-xs font-bold glass-card hover:border-[#FF4D2A]">Final Composite</button>
+            </div>
+          </div>
+          <div class="lg:col-span-7">
+            <div class="relative rounded-2xl overflow-hidden shadow-xl select-none aspect-[16/10] bg-neutral-900">
+              <img src="/images/opt_photo_manipulation.jpg" alt="After composite" class="absolute inset-0 w-full h-full object-cover" />
+              <div id="ba-before-clip" class="absolute inset-0 overflow-hidden" style="clip-path: inset(0 50% 0 0);">
+                <img src="/images/opt_before_ocean.jpg" alt="Before raw plate" class="w-full h-full object-cover" />
+              </div>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg text-[10px] font-bold bg-black/70 text-white">BEFORE</span>
+              <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg text-[10px] font-bold bg-[#FF4D2A] text-white">AFTER</span>
+              <div id="ba-divider" class="absolute top-0 bottom-0 w-0.5 bg-white" style="left: 50%;"><div class="w-9 h-9 -ml-4.5 rounded-full bg-white text-neutral-900 shadow-lg flex items-center justify-center absolute top-1/2 -translate-y-1/2 -translate-x-1/2"><i data-lucide="chevrons-left-right" class="w-4 h-4"></i></div></div>
+              <input id="ba-slider" type="range" min="0" max="100" value="50" class="ba-range absolute inset-0 w-full h-full cursor-ew-resize z-10 m-0" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tools -->
+    <section id="tools" class="py-8 sm:py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-5">
+        <div class="p-6 rounded-3xl glass-card space-y-3">
+          <div class="w-10 h-10 rounded-xl bg-[#001E36] text-[#31A8FF] font-black flex items-center justify-center">Ps</div>
+          <h3 class="font-bold text-lg">Adobe Photoshop</h3>
+          <p class="text-xs sm:text-sm text-neutral-600 dark:text-neutral-300">Photo manipulation, product retouching, packaging mockups, posters, and YouTube thumbnails.</p>
+        </div>
+        <div class="p-6 rounded-3xl glass-card space-y-3">
+          <div class="w-10 h-10 rounded-xl bg-[#330000] text-[#FF9A00] font-black flex items-center justify-center">Ai</div>
+          <h3 class="font-bold text-lg">Adobe Illustrator</h3>
+          <p class="text-xs sm:text-sm text-neutral-600 dark:text-neutral-300">Logo systems, vector illustrations, print-ready CMYK packaging dielines, and custom typography.</p>
+        </div>
+        <div class="p-6 rounded-3xl glass-card space-y-3">
+          <div class="w-10 h-10 rounded-xl bg-[#002B36] text-[#00C4CC] font-black flex items-center justify-center">C</div>
+          <h3 class="font-bold text-lg">Canva</h3>
+          <p class="text-xs sm:text-sm text-neutral-600 dark:text-neutral-300">Client-editable social media brand kits, Instagram carousels, pitch decks, and rapid ad creatives.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services + Estimator (Balanced 2x2 Cards on Left — ZERO Blank Void!) -->
+    <section id="services" class="py-10 sm:py-14">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-6 items-stretch">
+        <div class="lg:col-span-7 flex flex-col justify-between gap-5">
+          <div class="space-y-1.5">
+            <span class="text-xs font-bold uppercase tracking-widest text-[#FF4D2A]">Services &amp; Process</span>
+            <h2 class="text-2xl sm:text-4xl font-black tracking-tight">Design Services Built for Growth</h2>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-4 flex-1">
+            <div class="p-5 rounded-2xl glass-card space-y-1.5">
+              <div class="text-xs font-black text-[#FF4D2A]">01 · BRANDING</div>
+              <h3 class="font-bold text-base">Brand Identity &amp; Logos</h3>
+              <p class="text-xs text-neutral-600 dark:text-neutral-300">Primary &amp; secondary logos, color palette, typography pairing, and mini brand guidelines.</p>
+            </div>
+            <div class="p-5 rounded-2xl glass-card space-y-1.5">
+              <div class="text-xs font-black text-[#FF4D2A]">02 · SOCIAL</div>
+              <h3 class="font-bold text-base">Social Media Creatives</h3>
+              <p class="text-xs text-neutral-600 dark:text-neutral-300">Scroll-stopping Instagram posts, carousels, ad creatives, thumbnails, and Canva kits.</p>
+            </div>
+            <div class="p-5 rounded-2xl glass-card space-y-1.5">
+              <div class="text-xs font-black text-[#FF4D2A]">03 · PRINT</div>
+              <h3 class="font-bold text-base">Packaging &amp; Collateral</h3>
+              <p class="text-xs text-neutral-600 dark:text-neutral-300">Print-ready CMYK labels, pouches, boxes, brochures, menus, and stationery.</p>
+            </div>
+            <div class="p-5 rounded-2xl glass-card space-y-1.5">
+              <div class="text-xs font-black text-[#FF4D2A]">04 · DIGITAL ART</div>
+              <h3 class="font-bold text-base">Posters &amp; Photo Art</h3>
+              <p class="text-xs text-neutral-600 dark:text-neutral-300">Event posters, album covers, photo manipulations, and campaign key visuals.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 p-6 rounded-3xl glass-dark-panel text-white flex flex-col justify-between gap-4 shadow-xl">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-widest text-[#FF4D2A]">Interactive Estimator</span>
+            <h3 class="text-xl font-black mt-0.5">Quick Project Scope Estimator</h3>
+          </div>
+          <div class="space-y-2 text-sm">
+            <label class="flex justify-between p-2.5 rounded-xl bg-white/10 hover:bg-white/15 cursor-pointer"><span><input type="checkbox" class="estimator-cb accent-[#FF4D2A] mr-2" value="Brand Identity & Logo" data-days="4" data-min="3500" data-max="7000" checked />Brand Identity</span><span class="text-xs text-neutral-300">~4d</span></label>
+            <label class="flex justify-between p-2.5 rounded-xl bg-white/10 hover:bg-white/15 cursor-pointer"><span><input type="checkbox" class="estimator-cb accent-[#FF4D2A] mr-2" value="Social Media Pack" data-days="3" data-min="2500" data-max="5000" />Social Media Pack</span><span class="text-xs text-neutral-300">~3d</span></label>
+            <label class="flex justify-between p-2.5 rounded-xl bg-white/10 hover:bg-white/15 cursor-pointer"><span><input type="checkbox" class="estimator-cb accent-[#FF4D2A] mr-2" value="Packaging / Print" data-days="4" data-min="3000" data-max="6500" />Packaging / Print</span><span class="text-xs text-neutral-300">~4d</span></label>
+            <label class="flex justify-between p-2.5 rounded-xl bg-white/10 hover:bg-white/15 cursor-pointer"><span><input type="checkbox" class="estimator-cb accent-[#FF4D2A] mr-2" value="Poster / Photo Art" data-days="2" data-min="1200" data-max="2800" />Poster / Photo Art</span><span class="text-xs text-neutral-300">~2d</span></label>
+          </div>
+          <div class="flex gap-2">
+            <button type="button" data-speed="standard" class="speed-btn flex-1 py-2 rounded-xl text-xs font-bold bg-[#FF4D2A] text-white">Standard</button>
+            <button type="button" data-speed="express" class="speed-btn flex-1 py-2 rounded-xl text-xs font-bold bg-white/10 text-neutral-300">Express (+25%)</button>
+          </div>
+          <div class="flex justify-between items-center p-3.5 rounded-xl bg-black/40 border border-white/10"><span id="est-price" class="font-black">₹3,500 – ₹7,000</span><span id="est-days" class="text-xs font-bold text-[#FF4D2A]">4 Days</span></div>
+          <button id="apply-estimate-btn" type="button" class="w-full py-3 rounded-xl text-sm font-bold bg-white text-neutral-900 hover:bg-[#FF4D2A] hover:text-white transition-colors">Use Scope in Contact Form</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & FAQ Side-by-Side on Desktop (Zero Vertical Bloat) -->
+    <section id="about" class="py-10 sm:py-14">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-5 p-6 sm:p-7 rounded-3xl glass-card space-y-4">
+          <span class="text-xs font-bold uppercase tracking-widest text-[#FF4D2A]">About &amp; Mini-CV</span>
+          <h2 class="text-2xl sm:text-3xl font-black">Meet Nikhil Kanojiya</h2>
+          <p class="text-sm text-neutral-600 dark:text-neutral-300 leading-relaxed">Completed a formal Graphic Design course with 1 year of practical experience across brand identity, social media design, packaging, and Photoshop compositing.</p>
+          <div class="grid grid-cols-2 gap-3 text-xs pt-1">
+            <div class="p-3 rounded-xl bg-white/60 dark:bg-white/5"><div class="font-bold">Experience</div><div class="text-neutral-500 dark:text-neutral-400">1 Year Graphic Design</div></div>
+            <div class="p-3 rounded-xl bg-white/60 dark:bg-white/5"><div class="font-bold">Training</div><div class="text-neutral-500 dark:text-neutral-400">Graphic Design Course</div></div>
+          </div>
+          <button id="open-cv-btn" type="button" class="w-full py-3 rounded-2xl text-sm font-bold bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 hover:bg-[#FF4D2A] dark:hover:bg-[#FF4D2A] dark:hover:text-white transition-colors">View / Print Resume</button>
+        </div>
+
+        <div id="faq" class="lg:col-span-7 space-y-3">
+          <div class="px-1"><span class="text-xs font-bold uppercase tracking-widest text-[#FF4D2A]">FAQ</span><h2 class="text-2xl font-black">Common Questions</h2></div>
+          <div id="faq-list" class="space-y-2.5"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-10 sm:py-14">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="p-6 sm:p-8 rounded-3xl glass-card grid lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-5 space-y-4">
+            <span class="text-xs font-bold uppercase tracking-widest text-[#FF4D2A]">Contact</span>
+            <h2 class="text-3xl font-black">Let's work together.</h2>
+            <p class="text-sm text-neutral-600 dark:text-neutral-300">Send your brief via the form or message directly on WhatsApp for a fast reply.</p>
+            <div class="p-3.5 rounded-2xl bg-white/70 dark:bg-white/5 border border-white/50 dark:border-white/10 flex items-center justify-between gap-3">
+              <span id="contact-email-display" class="text-xs sm:text-sm font-bold truncate">Loading...</span>
+              <button id="copy-email-btn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-neutral-900 dark:bg-white text-white dark:text-neutral-900 shrink-0">Copy</button>
+            </div>
+            <a id="whatsapp-direct-link" href="#" target="_blank" rel="noopener noreferrer" class="block p-3.5 rounded-2xl bg-emerald-500/15 border border-emerald-500/35 hover:border-emerald-500 font-bold text-sm text-emerald-700 dark:text-emerald-400 transition-colors">Chat Directly on WhatsApp →</a>
+            <div class="text-xs text-neutral-500 dark:text-neutral-400" id="contact-location-display">Mumbai, India · Remote &amp; On-site</div>
+            <div class="flex flex-wrap gap-2" id="social-links-container"></div>
+          </div>
+
+          <form id="contact-form" class="lg:col-span-7 space-y-3.5">
+            <div class="grid sm:grid-cols-2 gap-3.5">
+              <input id="inq-name" type="text" required placeholder="Your Name *" class="px-4 py-3 rounded-xl text-sm bg-white/80 dark:bg-neutral-900/80 border border-neutral-200 dark:border-neutral-700 focus:outline-none focus:ring-2 focus:ring-[#FF4D2A]" />
+              <input id="inq-email" type="email" required placeholder="Your Email *" class="px-4 py-3 rounded-xl text-sm bg-white/80 dark:bg-neutral-900/80 border border-neutral-200 dark:border-neutral-700 focus:outline-none focus:ring-2 focus:ring-[#FF4D2A]" />
+            </div>
+            <div class="grid sm:grid-cols-2 gap-3.5">
+              <select id="inq-service" class="px-4 py-3 rounded-xl text-sm bg-white/80 dark:bg-neutral-900/80 border border-neutral-200 dark:border-neutral-700">
+                <option>Brand Identity &amp; Logo</option><option>Social Media Creatives</option><option>Packaging &amp; Print</option><option>Poster / Photo Manipulation</option><option>Full-Time / Junior Role</option><option>Custom Bundle</option>
+              </select>
+              <input id="inq-budget" type="text" placeholder="Budget (e.g. ₹3,500 – ₹7,000)" class="px-4 py-3 rounded-xl text-sm bg-white/80 dark:bg-neutral-900/80 border border-neutral-200 dark:border-neutral-700" />
+            </div>
+            <textarea id="inq-message" rows="4" required placeholder="Tell Nikhil about your project..." class="w-full px-4 py-3 rounded-xl text-sm bg-white/80 dark:bg-neutral-900/80 border border-neutral-200 dark:border-neutral-700 focus:outline-none focus:ring-2 focus:ring-[#FF4D2A]"></textarea>
+            <button type="submit" class="w-full py-3.5 rounded-2xl text-sm font-bold bg-[#FF4D2A] hover:bg-[#E63E1C] text-white shadow-lg transition-colors">Send Inquiry</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-6 text-xs text-neutral-500 dark:text-neutral-400 text-center">
+    © 2026 Nikhil Kanojiya · Graphic Designer Portfolio
+  </footer>
+
+  <!-- Multi-Image Case Study Modal -->
+  <div id="project-modal" class="hidden fixed inset-0 z-50 modal-backdrop bg-black/75 flex items-center justify-center p-4 overflow-y-auto">
+    <div class="glass-card rounded-3xl max-w-4xl w-full overflow-hidden shadow-2xl my-auto max-h-[92vh] flex flex-col">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-white/20">
+        <div class="flex items-center gap-2"><span id="modal-category" class="px-2.5 py-1 rounded-lg text-xs font-bold bg-[#FF4D2A]/15 text-[#FF4D2A]"></span><span id="modal-slide-counter" class="text-xs text-neutral-500"></span></div>
+        <button id="close-project-modal" type="button" class="p-2"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <div class="overflow-y-auto p-6 space-y-5">
+        <div class="relative rounded-2xl overflow-hidden bg-neutral-900">
+          <img id="modal-image" src="" alt="" class="w-full max-h-[420px] object-cover" />
+          <button id="modal-prev-slide" type="button" class="hidden absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-black/65 text-white flex items-center justify-center"><i data-lucide="chevron-left" class="w-5 h-5"></i></button>
+          <button id="modal-next-slide" type="button" class="hidden absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-black/65 text-white flex items-center justify-center"><i data-lucide="chevron-right" class="w-5 h-5"></i></button>
+        </div>
+        <div id="modal-thumbs" class="hidden flex gap-2 overflow-x-auto"></div>
+        <div class="flex flex-wrap justify-between items-start gap-4">
+          <div><h3 id="modal-title" class="text-2xl font-black"></h3><p id="modal-meta" class="text-xs text-neutral-500"></p></div>
+          <div class="flex gap-2">
+            <button id="modal-like-btn" type="button" class="px-3 py-2 rounded-xl text-xs font-bold glass-card">♥ <span id="modal-like-count">0</span></button>
+            <button id="modal-inquire-btn" type="button" class="px-4 py-2 rounded-xl text-xs font-bold bg-neutral-900 dark:bg-white text-white dark:text-neutral-900">Request Similar</button>
+          </div>
+        </div>
+        <div id="modal-tools" class="flex flex-wrap gap-2"></div>
+        <div class="grid sm:grid-cols-2 gap-4 text-sm"><p id="modal-brief"></p><p id="modal-approach"></p></div>
+        <div id="modal-deliverables" class="flex flex-wrap gap-2"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Printable CV Modal -->
+  <div id="cv-modal" class="hidden fixed inset-0 z-50 modal-backdrop bg-black/70 flex items-center justify-center p-4">
+    <div class="glass-card rounded-3xl max-w-2xl w-full p-6 space-y-4">
+      <div class="flex justify-between items-center"><span class="font-bold">Resume — Nikhil Kanojiya</span><div class="flex gap-2"><button id="print-cv-btn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-[#FF4D2A] text-white">Print / Save PDF</button><button id="close-cv-modal" type="button" class="px-2">✕</button></div></div>
+      <div id="printable-cv-area" class="space-y-3 text-sm">
+        <h2 class="text-2xl font-black">Nikhil Kanojiya — Graphic Designer</h2>
+        <div class="text-xs text-neutral-500"><span id="cv-email"></span> · <span id="cv-location"></span></div>
+        <p><strong>Experience:</strong> 1 Year of Graphic Design Experience (Brand Identity, Packaging, Social Media, Photo Manipulation).</p>
+        <p><strong>Course:</strong> Graphic Design Course.</p>
+        <p><strong>Tools:</strong> Adobe Photoshop, Adobe Illustrator, Canva.</p>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

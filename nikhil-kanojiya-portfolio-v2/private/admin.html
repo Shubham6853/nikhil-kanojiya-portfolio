@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Owner Studio Admin — Nikhil Kanojiya</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="stylesheet" href="/admin-assets/admin.css" />
+</head>
+<body class="min-h-screen antialiased p-4 sm:p-8">
+  <div class="max-w-5xl mx-auto space-y-6">
+    <div class="flex items-center justify-between border-b border-white/10 pb-4">
+      <div>
+        <h1 class="text-xl font-black tracking-tight">NK. Private Studio Admin</h1>
+        <p class="text-xs text-neutral-400">Protected by bcrypt + HttpOnly JWT · Ready for 200+ works</p>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="/" class="text-xs font-semibold text-neutral-400 hover:text-white">View Live Site →</a>
+        <button id="logout-btn" class="hidden px-3 py-1.5 rounded-lg text-xs font-bold bg-white/10 hover:bg-red-600">Sign Out</button>
+      </div>
+    </div>
+
+    <div id="login-card" class="max-w-sm mx-auto p-6 rounded-2xl glass-admin space-y-4">
+      <h2 class="font-bold text-base">Owner Sign In</h2>
+      <form id="login-form" class="space-y-3">
+        <input id="pass-input" type="password" required placeholder="Enter admin password" class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-black/40 border border-white/15" />
+        <div id="login-err" class="hidden text-xs text-red-400"></div>
+        <button type="submit" class="w-full py-2.5 rounded-xl text-sm font-bold bg-[#FF4D2A] hover:bg-[#E63E1C] text-white">Sign In</button>
+      </form>
+    </div>
+
+    <div id="dashboard" class="hidden space-y-6">
+      <!-- Upload Row: Bulk Upload (for 200+ works) + Single Case Study -->
+      <div class="grid md:grid-cols-2 gap-6">
+        <form id="bulk-form" class="p-6 rounded-2xl glass-admin space-y-3.5">
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-widest text-[#FF4D2A]">Fast for 200+ Works</span>
+            <h2 class="font-bold text-base">Bulk Upload (Up to 30 Images at Once)</h2>
+            <p class="text-xs text-neutral-400 mt-0.5">Each image becomes its own portfolio card automatically using the filename.</p>
+          </div>
+          <select name="category" class="w-full px-3.5 py-2.5 rounded-xl text-xs bg-black/40 border border-white/15">
+            <option>Social Media</option><option>Brand Identity</option><option>Packaging</option><option>Photo Manipulation</option><option>Vector Art</option><option>Print & Posters</option>
+          </select>
+          <input name="tools" value="Photoshop, Canva" placeholder="Tools (comma-separated)" class="w-full px-3.5 py-2.5 rounded-xl text-xs bg-black/40 border border-white/15" />
+          <input name="titlePrefix" placeholder="Optional prefix (e.g. Instagram Campaign)" class="w-full px-3.5 py-2.5 rounded-xl text-xs bg-black/40 border border-white/15" />
+          <input name="images" type="file" accept="image/*" multiple required class="block w-full text-xs text-neutral-300" />
+          <div id="bulk-status" class="text-xs text-emerald-400 hidden"></div>
+          <button type="submit" class="w-full py-2.5 rounded-xl text-xs font-bold bg-[#FF4D2A] text-white">Bulk Publish Selected Images</button>
+        </form>
+
+        <form id="upload-form" class="p-6 rounded-2xl glass-admin space-y-3.5">
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-widest text-[#31A8FF]">Multi-Slide Project</span>
+            <h2 class="font-bold text-base">Publish Detailed Case Study</h2>
+          </div>
+          <div class="grid grid-cols-2 gap-2.5">
+            <input name="title" required placeholder="Project Title" class="px-3 py-2.5 rounded-xl text-xs bg-black/40 border border-white/15" />
+            <select name="category" class="px-3 py-2.5 rounded-xl text-xs bg-black/40 border border-white/15">
+              <option>Brand Identity</option><option>Packaging</option><option>Photo Manipulation</option><option>Vector Art</option><option>Social Media</option><option>Print & Posters</option>
+            </select>
+          </div>
+          <input name="tools" value="Photoshop, Illustrator" placeholder="Tools" class="w-full px-3.5 py-2.5 rounded-xl text-xs bg-black/40 border border-white/15" />
+          <input name="images" type="file" accept="image/*" multiple required class="block w-full text-xs text-neutral-300" />
+          <textarea name="brief" rows="2" placeholder="Project brief" class="w-full px-3.5 py-2 rounded-xl text-xs bg-black/40 border border-white/15"></textarea>
+          <button type="submit" class="w-full py-2.5 rounded-xl text-xs font-bold bg-white text-neutral-900">Publish Case Study</button>
+        </form>
+      </div>
+
+      <!-- Inquiries + Email Alert Status -->
+      <div class="p-6 rounded-2xl glass-admin space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="font-bold text-base">Client Inquiries &amp; Email Alerts</h2>
+            <p id="email-status-label" class="text-xs text-neutral-400">Checking SMTP status...</p>
+          </div>
+          <button id="test-email-btn" type="button" class="px-4 py-2 rounded-xl text-xs font-bold bg-white/10 hover:bg-[#FF4D2A] text-white">Send Test Email Alert</button>
+        </div>
+        <div id="inquiries-list" class="space-y-2.5 text-xs"></div>
+      </div>
+
+      <!-- Contact Config & Works Manager -->
+      <div class="grid md:grid-cols-2 gap-6">
+        <form id="profile-form" class="p-6 rounded-2xl glass-admin space-y-3">
+          <h2 class="font-bold text-sm">Contact Details (config/contact.json)</h2>
+          <input id="p-availability" placeholder="Availability" class="w-full px-3 py-2 rounded-xl text-xs bg-black/40 border border-white/15" />
+          <input id="p-email" type="email" placeholder="Contact Email" class="w-full px-3 py-2 rounded-xl text-xs bg-black/40 border border-white/15" />
+          <input id="p-whatsapp" placeholder="WhatsApp (e.g. 919876543210)" class="w-full px-3 py-2 rounded-xl text-xs bg-black/40 border border-white/15" />
+          <input id="p-location" placeholder="Location" class="w-full px-3 py-2 rounded-xl text-xs bg-black/40 border border-white/15" />
+          <input id="p-behance" placeholder="Behance URL" class="w-full px-3 py-2 rounded-xl text-xs bg-black/40 border border-white/15" />
+          <input id="p-instagram" placeholder="Instagram URL" class="w-full px-3 py-2 rounded-xl text-xs bg-black/40 border border-white/15" />
+          <button type="submit" class="px-4 py-2 rounded-xl text-xs font-bold bg-white text-neutral-900">Save Contact Details</button>
+        </form>
+
+        <div class="p-6 rounded-2xl glass-admin space-y-3">
+          <div class="flex justify-between items-center">
+            <h3 class="font-bold text-sm">Published Works (<span id="admin-total-works">0</span>)</h3>
+          </div>
+          <div id="projects-list" class="space-y-2 text-xs max-h-80 overflow-y-auto pr-1"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="/admin-assets/admin.js"></script>
+</body>
+</html>
